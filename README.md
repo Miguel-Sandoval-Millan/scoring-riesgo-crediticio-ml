@@ -20,7 +20,7 @@ scoring-riesgo-crediticio-ml/
 ├── README.md                                  # Guía técnica, requisitos y pasos de ejecución
 ├── requirements.txt                           # Librerías y versiones requeridas
 ├── docs/
-│   └── Documento_Teorico_Scoring_ML.md        # Marco teórico, formulación Basilea y metodología
+│   └── Documento_Teorico_Scoring_ML.pdf       # Marco teórico, formulación Basilea y metodología
 ├── data/
 │   └── cartera_crediticia_mx.csv              # Base de datos de 1,500 solicitudes de crédito
 └── src/
