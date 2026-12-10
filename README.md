@@ -24,7 +24,7 @@ scoring-riesgo-crediticio-ml/
 ├── data/
 │   └── cartera_crediticia_mx.csv              # Base de datos de 1,500 solicitudes de crédito
 └── src/
-    └── modelo_scoring_crediticio.py           # Código fuente modularizado y comentado
+    └── modelo_scoring_crediticio.ipynb        # Código fuente modularizado y comentado
 ```
 
 ## ⚙️ Requisitos del Entorno
