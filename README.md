@@ -64,7 +64,7 @@ scoring-riesgo-crediticio-ml/
   * **Regresión Logística** (**ROC-AUC ~0.81**, **$KS \approx 0.47$**) demostró un poder predictivo sólido manteniendo interpretabilidad directa sobre las variables críticas del perfil crediticio.
     
 * **Variables de Mayor Impacto en el Riesgo de Mora:** El índice de carga financiera (`ratio_deuda_ingreso`), el número de atrasos en los últimos 12 meses (`atrasos_previos_12m`) y el porcentaje de utilización de líneas revolventes (`utilizacion_lineas_credito`) concentraron el mayor poder explicativo sobre la probabilidad de incumplimiento.
-* **Cuantificación de Pérdida Esperada ($EL$):** Al aplicar el modelo ganador sobre la cartera de prueba ($n = 375$ solicitudes) bajo una severidad de pérdida estándar ($LGD = 45\%$), se estimó una pérdida esperada agregada acotada respecto a la exposición total ($EAD$), permitiendo dimensionar con rigor actuarial las reservas preventivas requeridas.
+* **Cuantificación de Pérdida Esperada ($EL$):** Al aplicar el modelo ganador sobre la cartera de prueba ($n = 375$ solicitudes) bajo una severidad de pérdida estándar ($LGD = 45\$%), se estimó una pérdida esperada agregada acotada respecto a la exposición total ($EAD$), permitiendo dimensionar con rigor actuarial las reservas preventivas requeridas.
 
 ## 👤 Autor
 
