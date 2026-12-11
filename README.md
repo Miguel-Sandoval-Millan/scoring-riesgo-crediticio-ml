@@ -37,7 +37,7 @@ scoring-riesgo-crediticio-ml/
 1. **Clona el repositorio** en tu equipo local y entra al directorio:
 
    ```bash
-   git clone [https://github.com/Miguel-Sandoval-Millan/scoring-riesgo-crediticio-ml.git](https://github.com/Miguel-Sandoval-Millan/scoring-riesgo-crediticio-ml.git)
+   git clone https://github.com/Miguel-Sandoval-Millan/scoring-riesgo-crediticio-ml.git
    cd scoring-riesgo-crediticio-ml
    ```
 
