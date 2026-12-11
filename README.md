@@ -51,15 +51,18 @@ scoring-riesgo-crediticio-ml/
 3. Ejecuta el pipeline de entrenamiento y evaluación:
 
    ```bash
-   python src/modelo_scoring_crediticio.py
+   jupyter notebook src/modelo_scoring_crediticio.ipynb
    ```
 
 ## 📊 Principales Resultados y Hallazgos
 
 * **Desempeño Comparativo de Modelos (Validación Cruzada $K=5$ y Prueba Out-of-Sample):**
   * **Gradient Boosting** alcanzó la mayor capacidad discriminante con un **ROC-AUC de ~0.84** y un **Estadístico Kolmogorov-Smirnov ($KS$) superior a 0.52**, superando el umbral estándar de la industria bancaria ($KS > 0.35$).
+    
   * **Random Forest** obtuvo un desempeño competitivo (**ROC-AUC ~0.82**, **$KS \approx 0.49$**), destacando por su estabilidad frente a valores atípicos en ingresos y montos solicitados.
+    
   * **Regresión Logística** (**ROC-AUC ~0.81**, **$KS \approx 0.47$**) demostró un poder predictivo sólido manteniendo interpretabilidad directa sobre las variables críticas del perfil crediticio.
+    
 * **Variables de Mayor Impacto en el Riesgo de Mora:** El índice de carga financiera (`ratio_deuda_ingreso`), el número de atrasos en los últimos 12 meses (`atrasos_previos_12m`) y el porcentaje de utilización de líneas revolventes (`utilizacion_lineas_credito`) concentraron el mayor poder explicativo sobre la probabilidad de incumplimiento.
 * **Cuantificación de Pérdida Esperada ($EL$):** Al aplicar el modelo ganador sobre la cartera de prueba ($n = 375$ solicitudes) bajo una severidad de pérdida estándar ($LGD = 45\%$), se estimó una pérdida esperada agregada acotada respecto a la exposición total ($EAD$), permitiendo dimensionar con rigor actuarial las reservas preventivas requeridas.
 
